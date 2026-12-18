@@ -240,8 +240,7 @@ body.contrast .suite{background:#fff}
 .demo{position:fixed;bottom:0;right:0;z-index:39;background:rgba(0,0,0,.82);color:#eee;font-size:12px;padding:4px 12px;border-top-left-radius:10px}
 
 /* reveal */
-.rv-in{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
-.rv-in.vis{opacity:1;transform:none}
+.rv-in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv-in{opacity:1;transform:none}.hero .slide{transform:none}}
 
 /* ---------- responsive ---------- */
